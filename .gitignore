@@ -1,0 +1,6 @@
+.DS_Store
+.cache/
+.jekyll-cache/
+*.log
+.jekyll-metadata
+.sass-cache/
